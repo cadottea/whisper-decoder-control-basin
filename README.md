@@ -149,3 +149,11 @@ It does include the aggregate result tables needed to inspect the public claims.
 ## License and attribution
 
 This repository reports experimental results from a local sandbox derived from `whisper.cpp`. See the upstream project for its original license and source code.
+
+---
+
+## See also
+
+- [`lean-cross-impact-no-price-manipulation`](https://github.com/cadottea/lean-cross-impact-no-price-manipulation) — Lean 4 machine-verified proof that passivity conditions exclude price manipulation in nonlinear multi-asset impact models (0 sorry, 0 custom axioms).
+- [`quantlib-heston-calibration-stress-test`](https://github.com/cadottea/quantlib-heston-calibration-stress-test) — Heston calibration under hostile initialization — ~15.7x held-out RMSE reduction vs. plain LM, validated across 36+ seed/regime/engine combos.
+- [`qcl-native-pack-001`](https://github.com/cadottea/qcl-native-pack-001) — Audited, Lean-compatible engine package for QuantConnect/Lean research workflows (contact-gated).
